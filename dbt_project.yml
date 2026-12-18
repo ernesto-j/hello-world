@@ -1,0 +1,6 @@
+name: my_project
+version: 1.0.0
+profile: default
+models:
+  my_project:
+    +materialized: view
