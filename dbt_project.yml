@@ -1,4 +1,4 @@
-name: my_project
+name: 'dbt_fundamentals_on_demand'
 version: "1.0.0"
 config-version: 2
 profile: default
@@ -15,5 +15,11 @@ clean-targets:
   - dbt_packages
 
 models:
-  my_project:
-    +materialized: view
+  dbt_fundamentals_on_demand:
+    staging:
+      +materialized: view
+    
+    marts:
+      +materialized: table
+
+      
