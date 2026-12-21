@@ -6,4 +6,4 @@
         AMOUNT / 100.0 as amount,
         CREATED as created_at
 
-   from {{ source('stripe', 'payment') }}
+   from {{ source('stripe', 'payments') }}
