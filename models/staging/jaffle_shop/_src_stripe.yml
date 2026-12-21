@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: stripe
+    schema: dbt_ernestoj
+    tables:
+      - name: payments
+        identifier: stripe_payments
+        

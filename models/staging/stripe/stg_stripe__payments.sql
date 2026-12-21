@@ -6,4 +6,4 @@
         AMOUNT / 100.0 as amount,
         CREATED as created_at
 
-   from dbt_ernestoj.stripe_payments
+   from {{ source('stripe', 'payment') }}
