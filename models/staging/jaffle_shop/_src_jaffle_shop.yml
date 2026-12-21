@@ -1,0 +1,8 @@
+sources:
+  - name: jaffle_shop
+    datebase: dbt_ernestoj
+    schema: dbt_ernestoj
+    tables:
+      - name: customers
+      - name: orders
+      
