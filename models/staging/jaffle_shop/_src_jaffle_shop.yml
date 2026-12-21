@@ -1,8 +1,11 @@
+version: 2
+
 sources:
   - name: jaffle_shop
-    datebase: dbt_ernestoj
     schema: dbt_ernestoj
     tables:
       - name: customers
+        identifier: jaffle_shop_customers
+
       - name: orders
-      
+        identifier: jaffle_shop_orders

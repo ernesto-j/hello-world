@@ -4,4 +4,4 @@
         ORDER_DATE as order_date,
         STATUS as status
 
-    from dbt_ernestoj.jaffle_shop_orders
+    from {{ source('jaffle_shop', 'orders') }}

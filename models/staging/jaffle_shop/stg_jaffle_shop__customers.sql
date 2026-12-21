@@ -3,4 +3,4 @@
         FIRST_NAME as first_name,
         LAST_NAME as last_name
 
-    from dbt_ernestoj.jaffle_shop_customers
+    from {{ source('jaffle_shop', 'customers') }}
