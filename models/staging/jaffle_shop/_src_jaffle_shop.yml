@@ -3,19 +3,24 @@ version: 2
 sources:
   - name: jaffle_shop
     schema: dbt_ernestoj
+    description: A clone of a Postgres app database.
     tables:
       - name: customers
+        description: Raw customer data
         identifier: jaffle_shop_customers
           columns:
             - name: id
+              description: Primary key for customer data
               data_tests:
                 - unique
                 - not_null
 
       - name: orders
+        description: Raw orders data.
         identifier: jaffle_shop_orders
           columns:
             - name: id
+              description: Primary key for order data
               data_tests:
                 - unique
                 - not_null
